@@ -10,6 +10,8 @@ Entry for the [make.fun bounty "What Your Phone Battery Really Thinks of You Win
 
 > You used me as a flashlight to find my charger, which was in your other hand, and now I am at 3%.
 
+97 characters, one sentence — the battery's whole complaint in a single breath.
+
 ## Run
 
 ```sh
